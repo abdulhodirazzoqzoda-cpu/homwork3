@@ -61,3 +61,72 @@ header {
 .btn-blue img {
     width: 14px;
 }
+
+.hero-section {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-text {
+    max-width: 650px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    color: #222;
+    margin-bottom: 25px;
+    font-weight: 500;
+}
+
+.orange-code {
+    color: #F05A28;
+    font-family: monospace;
+    font-style: italic;
+}
+
+.hero-text p {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 30px;
+    max-width: 400px;
+}
+
+.btn-red {
+    background-color: #F04E23;
+    color: white;
+    border: none;
+    padding: 16px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.btn-red img {
+    width: 16px;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+}
+
+.arrow-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    margin-bottom: 60px;
+}
+
+.arrow-down {
+    width: 25px;
+    cursor: pointer;
+}
