@@ -273,3 +273,121 @@ header {
     color: #666;
     line-height: 1.6;
 }
+.section4 {
+    max-width: 1000px;
+    margin: 80px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.section4-title {
+    font-size: 36px;
+    color: #222;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.section4-text {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+}
+
+.video-container {
+    position: relative;
+    display: inline-block;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    max-width: 100%;
+}
+
+.platform-img {
+    width: 100%;
+    display: block;
+}
+
+.play-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80px;
+    height: 80px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.play-btn:hover {
+    transform: translate(-50%, -50%) scale(1.1);
+}
+.steps-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 60px;
+    margin-bottom: 60px;
+    text-align: left;
+}
+
+.step-card {
+    flex: 1;
+}
+
+.step-number {
+    font-size: 64px;
+    color: #38A3EE;
+    font-weight: 700;
+    margin-bottom: 20px;
+    line-height: 1;
+}
+
+.step-title {
+    font-size: 20px;
+    color: #222;
+    font-weight: 600;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.step-text {
+    font-size: 15px;
+    color: #666;
+    line-height: 1.6;
+}
+
+.bottom-action {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.start-btn {
+    background-color: #F04E23;
+    color: white;
+    border: none;
+    padding: 16px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.start-btn img {
+    width: 16px;
+}
+
+.action-text {
+    font-size: 14px;
+    color: #666;
+    max-width: 250px;
+    text-align: left;
+    line-height: 1.5;
+}
